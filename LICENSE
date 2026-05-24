@@ -1,0 +1,50 @@
+Aibys2 Source License
+Copyright (c) 2026 Arlchoose-code
+
+Author: Arlchoose-code
+Project: Aibys2
+
+Permission is granted to use, copy, modify, study, train with, and build upon
+this project, including for commercial AI models, paid AI applications, hosted
+AI services, research projects, internal tools, and derivative model training,
+subject to the conditions below.
+
+Allowed uses:
+
+1. You may use this source code to train, fine-tune, evaluate, serve, or deploy
+   AI models.
+2. You may build free or paid AI products, applications, services, or workflows
+   using models trained with this project.
+3. You may modify and adapt the code for your own research, product, company,
+   or community project.
+4. You may share modified versions of this project as long as attribution is
+   preserved.
+
+Conditions:
+
+1. Attribution must be preserved. Any copy, fork, derivative repository,
+   publication, model card, product documentation, or public release based on
+   this project must credit:
+
+   "Aibys2 by Arlchoose-code"
+
+2. You may not sell, repackage, sublicense, or redistribute this source code
+   repository itself as a standalone paid product.
+3. You may not remove or hide the original author attribution from the source
+   files, documentation, or license notice.
+4. You may not imply that Arlchoose-code endorses your project, model, product,
+   or service unless written permission is granted.
+5. You are responsible for the datasets, model outputs, products, and services
+   you build with this project.
+
+Clarification:
+
+This license allows commercial use of trained models and AI services built with
+this project. The restriction is on selling this source code package itself as a
+standalone product without permission.
+
+This project is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability, fitness
+for a particular purpose, and noninfringement. In no event shall the author be
+liable for any claim, damages, or other liability arising from the use of this
+project.
